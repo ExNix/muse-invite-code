@@ -1,6 +1,8 @@
-# Muse 邀请码 8IIYAY
+# Muse 邀请码 8IIYAY（仅剩 3 次）
 
 免费分享我的 Muse 邀请码：**8IIYAY**（8 后面是两个大写字母 I，不是小写 L）
+
+**剩余可用次数：3 次**（2026-12-20 更新，先到先得，兑完即止）
 
 ## 怎么兑换
 
@@ -19,9 +21,9 @@
 
 ---
 
-# Muse Invite Code 8IIYAY
+# Muse Invite Code 8IIYAY (3 uses left)
 
-Free Muse invite code: **8IIYAY** (two capital letter I after the 8)
+Free Muse invite code: **8IIYAY** (two capital letter I after the 8). **3 uses left** as of 20 Dec 2026.
 
 1. Join at https://muse.ai/join
 2. Redeem within **48 hours** of joining: App Settings > Redeem referral code, or web Settings > General > Usage > Redeem invite code
